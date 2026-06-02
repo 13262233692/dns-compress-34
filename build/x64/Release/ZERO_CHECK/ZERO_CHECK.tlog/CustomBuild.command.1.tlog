@@ -1,0 +1,10 @@
+^D:\SOLO-2\DNS-COMPRESS-34\BUILD\CMAKEFILES\E761840CDDDC9E50375D3DC4A4550BCA\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-2/dns-compress-34 -BD:/SOLO-2/dns-compress-34/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/SOLO-2/dns-compress-34/build/dns_compress.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

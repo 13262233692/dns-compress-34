@@ -1,0 +1,15 @@
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\adler32.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\adler32.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\compress.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\compress.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\crc32.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\crc32.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\deflate.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\deflate.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\gzclose.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\gzclose.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\gzlib.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\gzlib.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\gzread.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\gzread.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\gzwrite.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\gzwrite.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\inflate.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\inflate.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\infback.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\infback.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\inftrees.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\inftrees.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\inffast.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\inffast.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\trees.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\trees.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\uncompr.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\uncompr.obj
+D:\SOLO-2\dns-compress-34\build\_deps\zlib-src\zutil.c;D:\SOLO-2\dns-compress-34\build\_deps\zlib-build\zlib.dir\Release\zutil.obj

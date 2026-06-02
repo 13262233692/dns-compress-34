@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

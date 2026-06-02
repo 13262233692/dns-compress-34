@@ -1,0 +1,10 @@
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/dns_compress.dir
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/dns-compress.dir
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/dns_compress_test.dir
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/INSTALL.dir
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/ALL_BUILD.dir
+D:/SOLO-2/dns-compress-34/build/CMakeFiles/ZERO_CHECK.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-build/CMakeFiles/zlib.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-build/CMakeFiles/zlibstatic.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-build/CMakeFiles/INSTALL.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-build/CMakeFiles/ALL_BUILD.dir

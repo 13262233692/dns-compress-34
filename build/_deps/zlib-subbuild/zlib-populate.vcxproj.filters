@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\edb7a4c535a977940c82ba655aa3bb33\zlib-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\508ba3ce0a27e441fad2bbc4ae0c8065\zlib-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\6c57445fe5b1a679314fb600fbd5f3e4\zlib-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\SOLO-2\dns-compress-34\build\_deps\zlib-subbuild\CMakeFiles\zlib-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{AFF483D4-1370-3145-90AD-F1EB4C8DDFE1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

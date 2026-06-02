@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/zlib-populate"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/6c57445fe5b1a679314fb600fbd5f3e4/zlib-populate.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/508ba3ce0a27e441fad2bbc4ae0c8065/zlib-populate-complete.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-build.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-configure.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-download.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-install.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-patch.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-test.rule"
+		},
+		{
+			"file" : "D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/edb7a4c535a977940c82ba655aa3bb33/zlib-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"zlib-populate"
+		],
+		"name" : "zlib-populate"
+	}
+}

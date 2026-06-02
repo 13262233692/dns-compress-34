@@ -1,0 +1,10 @@
+^D:\SOLO-2\DNS-COMPRESS-34\BUILD\_DEPS\ZLIB-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild -BD:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild --check-stamp-file D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

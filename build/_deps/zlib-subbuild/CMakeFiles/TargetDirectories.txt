@@ -1,0 +1,3 @@
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/zlib-populate.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/SOLO-2/dns-compress-34/build/_deps/zlib-subbuild/CMakeFiles/ZERO_CHECK.dir
